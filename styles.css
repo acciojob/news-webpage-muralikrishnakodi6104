@@ -5,12 +5,12 @@
 .pictorial-news-section{
 	
 	padding:20px;
-	width:100px;
+	
 	text-align: center;
 	border-radius: 50px;
 }
 
-.heading{
+.header{
 	display:flex;
 	background-color: #011e29;
 	height:70px;
